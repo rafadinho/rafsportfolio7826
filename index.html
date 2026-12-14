@@ -1626,6 +1626,7 @@
   .blurb-panel p {
     margin: 0 0 4px 0;
   }
+  .blurb-panel a { color: inherit; text-decoration: underline; font-weight: bold; }
   .blurb-panel p:last-child {
     margin-bottom: 0;
   }
@@ -3126,6 +3127,7 @@ const ICON_MUTED = '<svg width="12" height="10" viewBox="0 0 15 12" style="displ
 
 const designWorkImages = [
   // ---- Newest pieces ----
+  { src: 'media/anna-luna-alice-longyu-gao-poster.jpg', cap: 'Anna Luna + Alice Longyu Gao Show Poster', blurb: 'Got the opportunity to make a show poster for <a href="https://open.spotify.com/artist/6uGADSP0D3HW4ZpALfJwUR" target="_blank" rel="noopener">Anna Luna</a> and <a href="https://open.spotify.com/artist/5HvKzBgj4yphQfBJjBJrhL" target="_blank" rel="noopener">Alice Longyu Gao</a>. Used some ASCII patterns that I had been inspired by.' },
   { src: 'media/squirrel1.jpg', cap: 'squirrel1', blurb: '' },
   { src: 'media/squirrel2.jpg', cap: 'squirrel2', blurb: '' },
   { src: 'media/squirrel3.jpg', cap: 'squirrel3', blurb: '' },
@@ -3213,6 +3215,7 @@ const videoPlaylist = [
 videoPlaylist.unshift({ src: 'media/mk-final-video.mp4', caption: "Michael Kameron 'The Mask' Edit", blurb: "2nd After Effects video I made. I felt like I learned a lot making this + was a ton of fun!" });
 
 const longVideoPlaylist = [
+  { youtubeId: 'Kijz7AdYx1s', caption: 'Tabano Hollow Emerald Session', blurb: "Filmed and edited Live Session for group 'Tabano Hollow'. Also the top artist on my 2026, so was pretty neat to get to do this." },
   { youtubeId: 'fK2nvMEHlxU', caption: 'Enrico Emerald Session', blurb: 'Live session for Enrico directly from his bedroom.' },
   { youtubeId: 'VbK4aqu4Wtw', caption: 'Zen Studios Emerald Session', blurb: 'Live session for rap group Zen Studios!' },
   { youtubeId: 'vJ72k9aYju4', caption: 'Key Found Emerald Session', blurb: 'First live session I ever did for Green Line Records!' },
@@ -4127,7 +4130,7 @@ function updateImageViewerContent(win, index) {
   if (statusEl) statusEl.textContent = img.cap;
 
   const blurbPanelP = win.querySelector('.blurb-panel p');
-  if (blurbPanelP) blurbPanelP.textContent = img.blurb || `Add two sentences about "${img.cap}" here.`;
+  if (blurbPanelP) blurbPanelP.innerHTML = img.blurb || `Add two sentences about "${img.cap}" here.`;
 
   addTaskbarItem('imgviewer', img.cap);
 }

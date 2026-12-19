@@ -4953,6 +4953,40 @@ const musicPlaylistStation5 = [
   { title: 'BELIEVE by venturing', artist: '', src: 'media/believe-venturing.m4a' }
 ];
 
+const musicPlaylistStation6 = [
+  { title: 'TELL ME SOMETHING B4 ITS OVER by jeryke', artist: '', src: 'media/tell-me-something-b4-its-over-jeryke.m4a' },
+  { title: 'HOOPS by Liam Mc Cay', artist: '', src: 'media/hoops-liam-mccay.mp3' },
+  { title: 'GET PAID by Liam Mc Cay', artist: '', src: 'media/get-paid-liam-mc-cay.m4a' },
+  { title: 'HOLLY by 9090gate', artist: '', src: 'media/holly-9090gate.m4a' },
+  { title: 'HENNYINMYTEA by earfzilla', artist: '', src: 'media/hennyinmytea-earfzilla.m4a' },
+  { title: 'AMNESIA by whereami', artist: '', src: 'media/amnesia-whereami.m4a' },
+  { title: 'ROUND HERE by earfzilla', artist: '', src: 'media/round-here-earfzilla.mp3' },
+  { title: '@MYSELF by whereami', artist: '', src: 'media/myself-whereami.m4a' },
+  { title: 'HIGH by Sven Yamaha', artist: '', src: 'media/high-sven-yamaha.m4a' },
+  { title: 'SMOKESCREENS by whereami', artist: '', src: 'media/smokescreens-whereami.m4a' },
+  { title: 'HORSESHOE by Hooky, Winter', artist: '', src: 'media/horseshoe-hooky-winter.m4a' },
+  { title: 'ROLL WIT U by deathtoricky', artist: '', src: 'media/roll-wit-u-deathtoricky.m4a' },
+  { title: 'ARMED & READY by campthehills', artist: '', src: 'media/armed-and-ready-campthehills.m4a' },
+  { title: 'TOUCH HEAVEN by Jake Hogan', artist: '', src: 'media/touch-heaven-jake-hogan.m4a' },
+  { title: 'FREEDOM by campthehills', artist: '', src: 'media/freedom-campthehills.m4a' },
+  { title: 'MOVIE by Soraya Cinema', artist: '', src: 'media/movie-soraya-cinema.m4a' },
+  { title: 'PANTS ON FIRE by the sound chalk makes', artist: '', src: 'media/pants-on-fire-the-sound-chalk-makes.m4a' },
+  { title: 'DOWN WITH THE SNOW by campthehills', artist: '', src: 'media/down-with-the-snow-campthehills.m4a' },
+  { title: 'STILL DONT FEEL THE SAME by jeryke', artist: '', src: 'media/still-dont-feel-the-same-jeryke.m4a' },
+  { title: 'IT SOUNDS STUP1D I KNOW!! . by jeryke', artist: '', src: 'media/it-sounds-stup1d-i-know-jeryke.m4a' },
+  { title: 'TESLA by m4lty.s', artist: '', src: 'media/tesla-m4lty-s.m4a' },
+  { title: 'AI LOVE by Soraya Cinema', artist: '', src: 'media/ai-love-soraya-cinema.m4a' },
+  { title: 'LIGHTERS by campthehills', artist: '', src: 'media/lighters-campthehills.m4a' },
+  { title: 'BOSSMAN by osk', artist: '', src: 'media/bossman-osk.m4a' },
+  { title: 'PURPLE SMOKE by earfzilla', artist: '', src: 'media/purple-smoke-earfzilla.m4a' },
+  { title: 'ALL YEAR by deathtoricky', artist: '', src: 'media/all-year-deathtoricky.m4a' },
+  { title: 'BACKROADS by earfzilla', artist: '', src: 'media/backroads-earfzilla.m4a' },
+  { title: 'LEECH by campthehills', artist: '', src: 'media/leech-campthehills.m4a' },
+  { title: 'AINT MY STYLE by whereami', artist: '', src: 'media/aint-my-style-whereami.m4a' },
+  { title: 'WHEN IM WITH YOU by whereami', artist: '', src: 'media/when-im-with-you-whereami.m4a' },
+  { title: 'CLEAR by Liam Mc Cay, Dylan Thom', artist: '', src: 'media/clear-liam-mc-cay-dylan-thom.m4a' }
+];
+
 const musicPlaylist = [
   { title: '11TH DIMENSION by Julian Casablancas', artist: '', src: 'media/11th-dimension-julian-casablancas.mp3' },
   { title: '1979 by Smashing Pumpkins', artist: '', src: 'media/1979-smashing-pumpkins.mp3' },
@@ -6373,9 +6407,10 @@ startBtnEl.addEventListener('click', (e) => {
       station2: { tracks: musicPlaylistStation2, label: 'BUBBALUI.007 FM' },
       station3: { tracks: musicPlaylistStation3, label: 'CB.917 FM' },
       station4: { tracks: musicPlaylistStation4, label: 'BASTION.2030 FM' },
-      station5: { tracks: musicPlaylistStation5, label: 'JACKAL.777 FM' }
+      station5: { tracks: musicPlaylistStation5, label: 'JACKAL.777 FM' },
+      station6: { tracks: musicPlaylistStation6, label: 'YRYLĒND14. FM' }
     };
-    const NORMAL_STATION_ORDER = ['station1', 'station2', 'station3', 'station4', 'station5'];
+    const NORMAL_STATION_ORDER = ['station1', 'station2', 'station3', 'station4', 'station5', 'station6'];
 
     function goToStation(key) {
       if (key === 'secret') {

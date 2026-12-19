@@ -3066,7 +3066,8 @@
     <div class="blurb-bar">
       <button class="blurb-toggle" id="musicBlurbToggle" type="button" data-label="Blurb">Open Blurb</button>
       <button class="blurb-toggle" id="musicPlaylistToggle" type="button" data-label="Playlist">Open Playlist</button>
-      <button class="blurb-toggle" id="musicStationToggle" type="button">Change Station</button>
+      <button class="blurb-toggle" id="musicStationPrev" type="button" title="Previous station" style="white-space:nowrap;">« Station</button>
+      <button class="blurb-toggle" id="musicStationNext" type="button" title="Next station" style="white-space:nowrap;">Station »</button>
     </div>
     <div class="blurb-panel" id="musicBlurbPanel">
       <p id="musicBlurbText">Incredibly random assortment of my favorite songs!</p>
@@ -4803,7 +4804,7 @@ const musicPlaylistStation2 = [
   { title: 'BILLY CAME BACK by This Is Lorelei', artist: '', src: 'media/billy-came-back-this-is-lorelei.mp3' },
   { title: 'COME AND CHANGE MY BODY by Greg Freeman', artist: '', src: 'media/come-and-change-my-body-greg-freeman.mp3' },
   { title: "DARLIN' by Jean Dawson", artist: '', src: 'media/darlin-jean-dawson.mp3' },
-  { title: "DON'T CRY by will rhead", artist: '', src: 'media/dont-cry-will-rhead.mp3' },
+  { title: "DON'T CRY by Will Rhead, asianblonde.", artist: '', src: 'media/dont-cry-will-rhead.mp3' },
   { title: 'FLIP A COIN by Oscar Lindsey', artist: '', src: 'media/flip-a-coin-oscar-lindsey.mp3' },
   { title: 'HANG ON THE WALL WHAT YOU KILL by emory', artist: '', src: 'media/hang-on-the-wall-what-you-kill-emory.mp3' },
   { title: 'HOOPS by liam mccay', artist: '', src: 'media/hoops-liam-mccay.mp3' },
@@ -4997,6 +4998,71 @@ const musicPlaylistStation6 = [
   { title: 'WHERE WE STARTED by whereami', artist: '', src: 'media/where-we-started-whereami.m4a' }
 ];
 
+const musicPlaylistStation7 = [
+  { title: 'A DREAM GOES ON FOREVER by Vegyn, John Glacier', artist: '', src: 'media/a-dream-goes-on-forever-vegyn-john-glacier.m4a' },
+  { title: 'ADMIT IT by yeemz', artist: '', src: 'media/admit-it-yeemz.m4a' },
+  { title: 'AFTERLIFE by Alex G', artist: '', src: 'media/afterlife-alex-g.m4a' },
+  { title: 'AIN\'T IT EASY by Alex G', artist: '', src: 'media/aint-it-easy-alex-g.m4a' },
+  { title: 'ALINA by Alex G', artist: '', src: 'media/alina-alex-g.m4a' },
+  { title: 'AMERICAN JACKAL by Detroit California', artist: '', src: 'media/american-jackal-detroit-california.m4a' },
+  { title: 'ANYTHING AT ALL by Tabano Hollow', artist: '', src: 'media/anything-at-all-tabano-hollow.mp3' },
+  { title: 'BOBBY by Alex G', artist: '', src: 'media/bobby-alex-g.m4a' },
+  { title: 'BOBBY by Tabano Hollow', artist: '', src: 'media/bobby-tabano-hollow.m4a' },
+  { title: 'BONES by Tabano Hollow', artist: '', src: 'media/bones-tabano-hollow.mp3' },
+  { title: 'BOUNCE BOY by Alex G', artist: '', src: 'media/bounce-boy-alex-g.m4a' },
+  { title: 'BREAKIN by Tabano Hollow', artist: '', src: 'media/breakin-tabano-hollow.m4a' },
+  { title: 'BUG by Alex G', artist: '', src: 'media/bug-alex-g.m4a' },
+  { title: 'CARDS by Alex G', artist: '', src: 'media/cards-alex-g.m4a' },
+  { title: 'CARRY ME OHIO by Sun Kil Moon', artist: '', src: 'media/carry-me-ohio-sun-kil-moon.m4a' },
+  { title: 'CHANGE by Alex G', artist: '', src: 'media/change-alex-g.m4a' },
+  { title: 'CHEAPSKATE by Tabano Hollow', artist: '', src: 'media/cheapskate-tabano-hollow.m4a' },
+  { title: 'DEDICATED TO THE WORLD by Chanel Beads', artist: '', src: 'media/dedicated-to-the-world-chanel-beads.m4a' },
+  { title: "DON'T CRY by Will Rhead, asianblonde.", artist: '', src: 'media/dont-cry-will-rhead.mp3' },
+  { title: 'DONKEY HORSE by Horse Vision', artist: '', src: 'media/donkey-horse-horse-vision.m4a' },
+  { title: 'FALLING by Tabano Hollow', artist: '', src: 'media/falling-tabano-hollow.m4a' },
+  { title: 'FOREVER by Alex G', artist: '', src: 'media/forever-alex-g.mp3' },
+  { title: 'FOREVER KICKING by Tabano Hollow', artist: '', src: 'media/forever-kicking-tabano-hollow.m4a' },
+  { title: 'GHOST by Tabano Hollow', artist: '', src: 'media/ghost-tabano-hollow.m4a' },
+  { title: 'GNAW by Alex G', artist: '', src: 'media/gnaw-alex-g.m4a' },
+  { title: 'HELLO by Paper town', artist: '', src: 'media/hello-paper-town.m4a' },
+  { title: 'HOLLOW by Alex G', artist: '', src: 'media/hollow-alex-g.m4a' },
+  { title: 'HOPE by Alex G', artist: '', src: 'media/hope-alex-g.m4a' },
+  { title: 'HORSESHOE by Hooky, Winter', artist: '', src: 'media/horseshoe-hooky-winter.m4a' },
+  { title: 'I TRIED by Detroit California', artist: '', src: 'media/i-tried-detroit-california.m4a' },
+  { title: 'I WILL EAT MY HEART IN THE MORNING LIGHT by This Is Lorelei', artist: '', src: 'media/i-will-eat-my-heart-in-the-morning-light-this-is-lorelei.m4a' },
+  { title: 'ICEHEAD by Alex G', artist: '', src: 'media/icehead-alex-g.m4a' },
+  { title: 'IF I WAS A FOLKSTAR by The Avalanches', artist: '', src: 'media/if-i-was-a-folkstar-the-avalanches.mp3' },
+  { title: 'IN MY LIFE - REMASTERED 2009 by The Beatles', artist: '', src: 'media/in-my-life-remastered-2009-the-beatles.m4a' },
+  { title: 'I\'M ALL FUCKED UP by This Is Lorelei', artist: '', src: 'media/im-all-fucked-up-this-is-lorelei.m4a' },
+  { title: 'JESUS TREE by Detroit California', artist: '', src: 'media/jesus-tree-detroit-california.mp3' },
+  { title: 'KID by Tabano Hollow', artist: '', src: 'media/kid-tabano-hollow.mp3' },
+  { title: 'LEAKY, LEANING by Tabano Hollow', artist: '', src: 'media/leaky-leaning-tabano-hollow.m4a' },
+  { title: 'LIFE TIME WARRANTY by Cyberbully Mom Club', artist: '', src: 'media/life-time-warranty-cyberbully-mom-club.m4a' },
+  { title: 'LITTLE SPEED RACER by Tabano Hollow', artist: '', src: 'media/little-speed-racer-tabano-hollow.m4a' },
+  { title: 'LUCY by Cicada', artist: '', src: 'media/lucy-cicada.m4a' },
+  { title: 'NEXT CHRISTMAS by Detroit California, enrico', artist: '', src: 'media/next-christmas-detroit-california-enrico.m4a' },
+  { title: 'OBSOLETE by 10daji', artist: '', src: 'media/obsolete-10daji.m4a' },
+  { title: 'PILLOW CASE - DEMO by Tabano Hollow', artist: '', src: 'media/pillow-case-demo-tabano-hollow.m4a' },
+  { title: 'PROUD by Alex G', artist: '', src: 'media/proud-alex-g.m4a' },
+  { title: 'RECITAL by god of war, They Are Gutting a Body of Water, Hooky', artist: '', src: 'media/recital-god-of-war-they-are-gutting-a-body-of-water-hooky.m4a' },
+  { title: 'RUNNER by Alex G', artist: '', src: 'media/runner-alex-g.m4a' },
+  { title: 'RUNNING OUT by Free Range', artist: '', src: 'media/running-out-free-range.m4a' },
+  { title: 'SARAH by Alex G', artist: '', src: 'media/sarah-alex-g.mp3' },
+  { title: 'SARAH JOINS COLOR GUARD by tal castle', artist: '', src: 'media/sarah-joins-color-guard-tal-castle.m4a' },
+  { title: 'THE SINGER IN MY BAND by This Is Lorelei', artist: '', src: 'media/the-singer-in-my-band-this-is-lorelei.mp3' },
+  { title: 'THESE DAYS by Slow Pulp', artist: '', src: 'media/these-days-slow-pulp.mp3' },
+  { title: 'THINGS TO DO by Alex G', artist: '', src: 'media/things-to-do-alex-g.m4a' },
+  { title: 'TILT by Free Range', artist: '', src: 'media/tilt-free-range.m4a' },
+  { title: 'TO NEED by Patrick Baggett', artist: '', src: 'media/to-need-patrick-baggett.m4a' },
+  { title: 'TO YOU, by Tabano Hollow', artist: '', src: 'media/to-you-tabano-hollow.m4a' },
+  { title: 'TREEHOUSE by Alex G, Emily Yacina', artist: '', src: 'media/treehouse-alex-g-emily-yacina.m4a' },
+  { title: 'TWO LEGS - SNAIL MAIL VERSION by This Is Lorelei, Snail Mail', artist: '', src: 'media/two-legs-snail-mail-version-this-is-lorelei-snail-mail.m4a' },
+  { title: 'WAKE UP DEAD by Tabano Hollow', artist: '', src: 'media/wake-up-dead-tabano-hollow.m4a' },
+  { title: 'WHERE WE STARTED by whereami', artist: '', src: 'media/where-we-started-whereami.m4a' },
+  { title: 'WHERE\'S YOUR LOVE NOW by This Is Lorelei', artist: '', src: 'media/wheres-your-love-now-this-is-lorelei.mp3' },
+  { title: 'WHITNEY by the sound chalk makes', artist: '', src: 'media/whitney-the-sound-chalk-makes.m4a' }
+];
+
 const musicPlaylist = [
   { title: '11TH DIMENSION by Julian Casablancas', artist: '', src: 'media/11th-dimension-julian-casablancas.mp3' },
   { title: '1979 by Smashing Pumpkins', artist: '', src: 'media/1979-smashing-pumpkins.mp3' },
@@ -5165,6 +5231,44 @@ function pickRandomTrackIndex(currentIndex, total) {
 // show instantly; any other song is checked quietly, two at a time, and only
 // after the page has finished loading.
 const KNOWN_TRACK_SECONDS = {
+  'media/a-dream-goes-on-forever-vegyn-john-glacier.m4a': 280,
+  'media/admit-it-yeemz.m4a': 182,
+  'media/afterlife-alex-g.m4a': 210,
+  'media/aint-it-easy-alex-g.m4a': 175,
+  'media/alina-alex-g.m4a': 183,
+  'media/bobby-alex-g.m4a': 223,
+  'media/bobby-tabano-hollow.m4a': 290,
+  'media/bounce-boy-alex-g.m4a': 120,
+  'media/breakin-tabano-hollow.m4a': 166,
+  'media/bug-alex-g.m4a': 160,
+  'media/carry-me-ohio-sun-kil-moon.m4a': 381,
+  'media/change-alex-g.m4a': 124,
+  'media/cheapskate-tabano-hollow.m4a': 133,
+  'media/dedicated-to-the-world-chanel-beads.m4a': 182,
+  'media/falling-tabano-hollow.m4a': 138,
+  'media/forever-kicking-tabano-hollow.m4a': 236,
+  'media/ghost-tabano-hollow.m4a': 157,
+  'media/hollow-alex-g.m4a': 244,
+  'media/hope-alex-g.m4a': 157,
+  'media/i-tried-detroit-california.m4a': 177,
+  'media/i-will-eat-my-heart-in-the-morning-light-this-is-lorelei.m4a': 197,
+  'media/im-all-fucked-up-this-is-lorelei.m4a': 274,
+  'media/in-my-life-remastered-2009-the-beatles.m4a': 147,
+  'media/leaky-leaning-tabano-hollow.m4a': 94,
+  'media/life-time-warranty-cyberbully-mom-club.m4a': 204,
+  'media/little-speed-racer-tabano-hollow.m4a': 180,
+  'media/next-christmas-detroit-california-enrico.m4a': 139,
+  'media/obsolete-10daji.m4a': 125,
+  'media/pillow-case-demo-tabano-hollow.m4a': 191,
+  'media/proud-alex-g.m4a': 297,
+  'media/running-out-free-range.m4a': 175,
+  'media/things-to-do-alex-g.m4a': 158,
+  'media/tilt-free-range.m4a': 160,
+  'media/to-need-patrick-baggett.m4a': 195,
+  'media/to-you-tabano-hollow.m4a': 234,
+  'media/treehouse-alex-g-emily-yacina.m4a': 159,
+  'media/two-legs-snail-mail-version-this-is-lorelei-snail-mail.m4a': 252,
+  'media/wake-up-dead-tabano-hollow.m4a': 174,
   'media/39-clues-with-the-west-end-youth-chorus-tal-castle.m4a': 222,
   'media/6ix-loukeman.m4a': 143,
   'media/ache-chanel-beads.m4a': 144,
@@ -6594,7 +6698,8 @@ startBtnEl.addEventListener('click', (e) => {
     }
     renderMiniPlaylist();
 
-    const stationToggleBtn = document.getElementById('musicStationToggle');
+    const stationPrevBtn = document.getElementById('musicStationPrev');
+    const stationNextBtn = document.getElementById('musicStationNext');
     const stationLabelEl = document.getElementById('desktopMusicStation');
     let currentStation = 'station1';
 
@@ -6604,9 +6709,10 @@ startBtnEl.addEventListener('click', (e) => {
       station3: { tracks: musicPlaylistStation3, label: 'CB.917 FM' },
       station4: { tracks: musicPlaylistStation4, label: 'BASTION.2030 FM' },
       station5: { tracks: musicPlaylistStation5, label: 'JACKAL.777 FM' },
-      station6: { tracks: musicPlaylistStation6, label: 'YRYLĒND14. FM' }
+      station6: { tracks: musicPlaylistStation6, label: 'YRYLĒND14. FM' },
+      station7: { tracks: musicPlaylistStation7, label: 'CŒRNFÆLD25. FM' }
     };
-    const NORMAL_STATION_ORDER = ['station1', 'station2', 'station3', 'station4', 'station5', 'station6'];
+    const NORMAL_STATION_ORDER = ['station1', 'station2', 'station3', 'station4', 'station5', 'station6', 'station7'];
 
     function goToStation(key) {
       if (key === 'secret') {
@@ -6642,15 +6748,16 @@ startBtnEl.addEventListener('click', (e) => {
       if (stationLabelEl) stationLabelEl.textContent = STATION_INFO[currentStation].label;
     };
 
-    if (stationToggleBtn) {
-      stationToggleBtn.addEventListener('click', () => {
-        const order = window.secretTrackMode
-          ? NORMAL_STATION_ORDER.concat('secret')
-          : NORMAL_STATION_ORDER;
-        const idx = order.indexOf(currentStation);
-        goToStation(order[(idx + 1) % order.length]);
-      });
+    function stepStation(dir) {
+      const order = window.secretTrackMode
+        ? NORMAL_STATION_ORDER.concat('secret')
+        : NORMAL_STATION_ORDER;
+      const idx = order.indexOf(currentStation);
+      const next = idx < 0 ? 0 : (idx + dir + order.length) % order.length;
+      goToStation(order[next]);
     }
+    if (stationPrevBtn) stationPrevBtn.addEventListener('click', () => stepStation(-1));
+    if (stationNextBtn) stationNextBtn.addEventListener('click', () => stepStation(1));
 
     function updateMiniPlaylistActive() {
       if (!miniPlaylistEl) return;
@@ -6944,8 +7051,9 @@ startBtnEl.addEventListener('click', (e) => {
     }
   }
 
-  // All buttons, plus non-button chrome elements (icons, taskbar items, Start button).
-  const CHROME_SELECTOR = "button, .icon, .task-item, #startBtn, #bootStartBtn";
+  // All buttons, plus non-button chrome elements (icons, taskbar items, Start button,
+  // and the pieces in the Design Work folder).
+  const CHROME_SELECTOR = "button, .icon, .task-item, #startBtn, #bootStartBtn, .gallery-item";
 
   document.addEventListener(
     "click",

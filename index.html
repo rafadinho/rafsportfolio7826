@@ -4333,7 +4333,7 @@ function openFolder(f) {
   if (f.type === 'gallery') {
     const items = designWorkImages.map((g, i) => `
       <div class="gallery-item" onclick="openImageViewer(${i})">
-        <div class="thumb"><img src="${g.src}" style="width:100%; height:100%; object-fit:cover;"></div>
+        <div class="thumb"><img src="${g.thumb || g.src}" loading="lazy" decoding="async" alt="" style="width:100%; height:100%; object-fit:cover;"></div>
         <div class="cap">${g.cap}</div>
       </div>
     `).join('');
@@ -5169,7 +5169,7 @@ function paintTrackDuration(i) {
 }
 
 function loadAllTrackDurations() {
-  const CONCURRENCY = 4;
+  const CONCURRENCY = 2;
   const queue = musicPlaylist.map((_, i) => i);
   let cursor = 0;
 
@@ -5189,7 +5189,17 @@ function loadAllTrackDurations() {
 
   for (let c = 0; c < CONCURRENCY; c++) loadNext();
 }
-loadAllTrackDurations();
+// Wait until the page has finished loading and gone quiet, so these song-length
+// checks don't compete with Design Work images and videos for bandwidth.
+function scheduleTrackDurations() {
+  const start = () => setTimeout(() => {
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAllTrackDurations, { timeout: 5000 });
+    else loadAllTrackDurations();
+  }, 6000);
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, { once: true });
+}
+scheduleTrackDurations();
 
 function openMusicWindow() {
   const playlistHTML = musicPlaylist.map((song, i) => `

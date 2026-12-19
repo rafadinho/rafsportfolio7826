@@ -4919,6 +4919,40 @@ const musicPlaylistStation4 = [
   { title: 'SARAH JOINS COLOR GUARD by tal castle', artist: '', src: 'media/sarah-joins-color-guard-tal-castle.m4a' }
 ];
 
+const musicPlaylistStation5 = [
+  { title: 'DUST IN THE WIND by Chanel Beads', artist: '', src: 'media/dust-in-the-wind-chanel-beads.m4a' },
+  { title: 'PROFANE BREAK by Chanel Beads', artist: '', src: 'media/profane-break-chanel-beads.mp3' },
+  { title: 'I TOLD YOU I SAID I WAS OKAY by i wanna be a jack-o-lantern', artist: '', src: 'media/i-told-you-i-said-i-was-okay-i-wanna-be-a-jack-o-lantern.m4a' },
+  { title: 'ALESIS by Mk.gee', artist: '', src: 'media/alesis-mk-gee.mp3' },
+  { title: 'I HAVEN\'T FORGOTTEN YOU by Born At Midnite', artist: '', src: 'media/i-havent-forgotten-you-born-at-midnite.mp3' },
+  { title: 'DONKEY HORSE by Horse Vision', artist: '', src: 'media/donkey-horse-horse-vision.m4a' },
+  { title: 'STUCK by anna luna', artist: '', src: 'media/stuck-anna-luna.m4a' },
+  { title: 'MIRROR by Hooky', artist: '', src: 'media/mirror-hooky.m4a' },
+  { title: 'WHITNEY by the sound chalk makes', artist: '', src: 'media/whitney-the-sound-chalk-makes.m4a' },
+  { title: 'COACH by Sex Week', artist: '', src: 'media/coach-sex-week.m4a' },
+  { title: 'THUNDER ROAD by Colin Miller', artist: '', src: 'media/thunder-road-colin-miller.mp3' },
+  { title: 'ARMY by Detroit California', artist: '', src: 'media/army-detroit-california.m4a' },
+  { title: 'GLITTER by Oscar Lindsey', artist: '', src: 'media/glitter-oscar-lindsey.m4a' },
+  { title: 'ACHES by going up state', artist: '', src: 'media/going-up-state-aches.mp3' },
+  { title: 'SUN HAS SET by beabadoobee', artist: '', src: 'media/sun-has-set-beabadoobee.m4a' },
+  { title: 'WISH U WELL by shower curtain', artist: '', src: 'media/wish-u-well-shower-curtain.m4a' },
+  { title: 'UH OH! by Videotrash', artist: '', src: 'media/uh-oh-videotrash.m4a' },
+  { title: 'GORGEOUS NIGHT by Dead Calm', artist: '', src: 'media/gorgeous-night-dead-calm.m4a' },
+  { title: 'NOT ANYWHERE by alexgoffline', artist: '', src: 'media/not-anywhere-alexgoffline.m4a' },
+  { title: 'ACHE by Chanel Beads', artist: '', src: 'media/ache-chanel-beads.m4a' },
+  { title: 'FAKE PLASTIC TREES by Radiohead', artist: '', src: 'media/fake-plastic-trees-radiohead.m4a' },
+  { title: 'SPIDER by Jonah Paz', artist: '', src: 'media/spider-jonah-paz.m4a' },
+  { title: 'BALLOONS by Lunar Isles', artist: '', src: 'media/balloons-lunar-isles.m4a' },
+  { title: 'TRIPOLI by Pinback', artist: '', src: 'media/tripoli-pinback.m4a' },
+  { title: 'HEARD THE ARCADE CAUGHT FIRE by Pink Boy', artist: '', src: 'media/heard-the-arcade-caught-fire-pink-boy.m4a' },
+  { title: 'AMERICAN JACKAL by Detroit California', artist: '', src: 'media/american-jackal-detroit-california.m4a' },
+  { title: 'BREATHE by Eternal', artist: '', src: 'media/breathe-eternal.m4a' },
+  { title: 'SLEEP by Eternal', artist: '', src: 'media/sleep-eternal.m4a' },
+  { title: 'IT\'S WHAT YOU DO by i wanna be a jack-o-lantern, six days after christmas', artist: '', src: 'media/its-what-you-do-i-wanna-be-a-jack-o-lantern-six-days-after-christmas.m4a' },
+  { title: 'NO SLEEP by venturing', artist: '', src: 'media/no-sleep-venturing.m4a' },
+  { title: 'BELIEVE by venturing', artist: '', src: 'media/believe-venturing.m4a' }
+];
+
 const musicPlaylist = [
   { title: '11TH DIMENSION by Julian Casablancas', artist: '', src: 'media/11th-dimension-julian-casablancas.mp3' },
   { title: '1979 by Smashing Pumpkins', artist: '', src: 'media/1979-smashing-pumpkins.mp3' },
@@ -4929,6 +4963,7 @@ const musicPlaylist = [
   { title: 'ALESIS by Mk.gee', artist: '', src: 'media/alesis-mk-gee.mp3' },
   { title: 'ALL MY FRIENDS by LCD Soundsystem', artist: '', src: 'media/all-my-friends-lcd-soundsystem.mp3' },
   { title: 'ANYTHING AT ALL by Tabano Hollow', artist: '', src: 'media/anything-at-all-tabano-hollow.mp3' },
+  { title: 'ARMY by Detroit California', artist: '', src: 'media/army-detroit-california.m4a' },
   { title: 'BACK OF A TRUCK by Rostam', artist: '', src: 'media/back-of-a-truck-rostam.mp3' },
   { title: 'BAGS by Clairo', artist: '', src: 'media/bags-clairo.mp3' },
   { title: 'BEACHES by beabadoobee', artist: '', src: 'media/beaches-beabadoobee.mp3' },
@@ -6337,9 +6372,10 @@ startBtnEl.addEventListener('click', (e) => {
       station1: { tracks: musicPlaylist,         label: 'RAFADINHO.11 FM' },
       station2: { tracks: musicPlaylistStation2, label: 'BUBBALUI.007 FM' },
       station3: { tracks: musicPlaylistStation3, label: 'CB.917 FM' },
-      station4: { tracks: musicPlaylistStation4, label: 'BASTION.2030 FM' }
+      station4: { tracks: musicPlaylistStation4, label: 'BASTION.2030 FM' },
+      station5: { tracks: musicPlaylistStation5, label: 'AMERICANJACKAL.76 FM' }
     };
-    const NORMAL_STATION_ORDER = ['station1', 'station2', 'station3', 'station4'];
+    const NORMAL_STATION_ORDER = ['station1', 'station2', 'station3', 'station4', 'station5'];
 
     function goToStation(key) {
       if (key === 'secret') {
